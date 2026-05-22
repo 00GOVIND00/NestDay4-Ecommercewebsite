@@ -1,0 +1,11 @@
+<div class="product-grid">
+<div class="card">
+  <img src="{{data.image}}" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h4 class="card-title">{{data.title}}</h4>
+    <p class="price">{{data.price}}</p> 
+    <!-- we chose [routerLink] because we have to pass the Id also, that is why we chose this array -->
+    <button class="btn-primary" [routerLink]="['/productdetaill', data.id]">View</button>
+  </div>
+</div>
+</div>

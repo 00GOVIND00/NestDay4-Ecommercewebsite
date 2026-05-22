@@ -1,0 +1,13 @@
+.salesbanner{
+   background-color: #1a1a1a;
+   height: 150px;
+
+}
+.salesbanner div{
+    padding-top: 20px;
+    text-align: center;
+    color: rgb(214, 209, 209);
+    font-weight: lighter;
+   
+
+}
